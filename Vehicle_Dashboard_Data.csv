@@ -1,0 +1,11 @@
+Date,Car,Trip Type,Distance (km),Fuel Used (L),Fuel Cost (₹),Maintenance (₹),Notes
+2025-01-05,i20 N Line,City,45,4.0,480,0,Normal drive
+2025-02-10,i20 N Line,Highway,320,18.0,1980,0,Long trip
+2025-03-15,Polo 1.0 TSI,City,35,3.0,345,0,Office commute
+2025-04-12,i20 N Line,Service,0,0.0,0,2500,Annual checkup
+2025-05-20,Polo 1.0 TSI,Highway,280,15.0,1650,0,Weekend trip
+2025-06-08,i20 N Line,City,50,4.5,540,0,Shopping trip
+2025-07-25,Polo 1.0 TSI,Service,0,0.0,0,1800,Regular maintenance
+2025-08-19,i20 N Line,Highway,350,19.0,2090,0,Family tour
+2025-09-10,Polo 1.0 TSI,City,30,2.8,320,0,Short drive
+2025-10-05,i20 N Line,City,40,3.9,460,0,Office commute
